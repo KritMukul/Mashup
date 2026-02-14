@@ -1,52 +1,37 @@
-# YouTube Mashup Assignment
+# YouTube Mashup
 
-## Requirements
+Creates audio mashups from YouTube videos.
 
-Before running the program, you need to install the required dependencies and ffmpeg.
-
-### Step 1: Install Python Dependencies
+## Setup
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Or install individually:
+Install FFmpeg: https://ffmpeg.org/download.html
+
+## Usage
+
+**Command Line:**
 ```bash
-pip install yt-dlp pydub ffmpeg-python
+python 102303213.py "Singer Name" 20 20 output.mp3
 ```
 
-### Step 2: Install FFmpeg
-
-FFmpeg is required for audio processing. Download and install from:
-- Windows: https://ffmpeg.org/download.html or use `choco install ffmpeg` (if you have Chocolatey)
-- Or download from: https://github.com/BtbN/FFmpeg-Builds/releases
-
-After installation, make sure ffmpeg is in your system PATH.
-
-
-### Example:
+**Web App:**
 ```bash
-python 102303213.py "Sharry Maan" 20 20 output.mp3
+python app.py
 ```
+Visit: http://localhost:5000
 
-### Parameters:
-- **SingerName**: Name of the singer (use quotes if name has spaces)
-- **NumberOfVideos**: Number of videos to download (must be > 10)
-- **AudioDuration**: Duration in seconds to cut from each audio (must be > 20)
-- **OutputFileName**: Name of the output mashup file (must end with .mp3)
+## Live Demo
+
+https://5mashup.vercel.app
 
 ## Features
 
--  Downloads N videos from YouTube
--  Converts videos to audio
--  Cuts first Y seconds from each audio
--  Merges all audio clips into one file
--  Input validation
--  Error handling
--  Automatic cleanup of temporary files
-
-## Notes
-
-- The program will create a temporary 'downloads' folder which will be cleaned up after execution
+- Downloads N YouTube videos
+- Converts to audio and cuts first Y seconds
+- Merges into single MP3 file
+- Web interface with email delivery
 - Make sure you have a stable internet connection for downloading videos
 - Processing time depends on the number of videos and their size
