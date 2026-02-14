@@ -58,5 +58,13 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
+# Documentation and setup files (keep locally, don't push)
 README_WEB.md
 DEPLOYMENT.md
+SETUP_GUIDE.md
+SETUP.bat
+deploy.ps1
+vercel-commands.ps1
+
+# Assignment PDF
+Assignment - Mashup.pdf
